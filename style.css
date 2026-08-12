@@ -1,0 +1,450 @@
+
+
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f9fc;
+    color: #111827;
+    line-height: 1.6;
+}
+
+/* CABEÇALHO */
+
+header {
+    background: #ffffff;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 6%;
+    border-bottom: 1px solid #e5e7eb;
+    position: sticky;
+    top: 0;
+    z-index: 100;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 800;
+    color: #0757d9;
+}
+
+.logo span {
+    color: #111827;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #374151;
+    text-decoration: none;
+    font-weight: 600;
+}
+
+nav a:hover {
+    color: #0757d9;
+}
+
+/* ÁREA PRINCIPAL */
+
+main {
+    width: 100%;
+}
+
+/* BANNER */
+
+.hero {
+    min-height: 520px;
+    padding: 70px 7%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    background: linear-gradient(135deg, #ffffff, #eef5ff);
+}
+
+.hero-text {
+    max-width: 570px;
+}
+
+.tag {
+    color: #0757d9;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 1px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 52px;
+    line-height: 1.1;
+    margin-bottom: 25px;
+}
+
+.hero h1 span {
+    color: #0757d9;
+}
+
+.hero-text > p:not(.tag) {
+    font-size: 18px;
+    color: #4b5563;
+    margin-bottom: 30px;
+}
+
+.botao {
+    display: inline-block;
+    background: #0757d9;
+    color: white;
+    text-decoration: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    font-weight: 700;
+    box-shadow: 0 8px 20px rgba(7, 87, 217, 0.2);
+}
+
+.botao:hover {
+    background: #0647b2;
+}
+
+/* IMAGEM DO BANNER */
+
+.hero-image {
+    width: 420px;
+    height: 320px;
+    background: linear-gradient(135deg, #0a5be7, #092f91);
+    border-radius: 25px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    box-shadow: 0 20px 40px rgba(0, 50, 150, 0.2);
+}
+
+.tecnologia {
+    color: white;
+    font-size: 30px;
+    font-weight: 800;
+    text-align: center;
+}
+
+/* BENEFÍCIOS */
+
+.beneficios {
+    background: white;
+    padding: 30px 7%;
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    border-bottom: 1px solid #e5e7eb;
+}
+
+.beneficios div {
+    padding: 10px;
+}
+
+.beneficios strong {
+    color: #0757d9;
+    font-size: 17px;
+}
+
+.beneficios p {
+    color: #6b7280;
+    font-size: 14px;
+}
+
+/* PRODUTOS */
+
+.produtos-section {
+    padding: 70px 7%;
+}
+
+.titulo-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: end;
+    margin-bottom: 35px;
+}
+
+.titulo-section h2 {
+    font-size: 34px;
+}
+
+.titulo-section a {
+    color: #0757d9;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.produtos {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.produto {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 20px;
+    position: relative;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+}
+
+.produto-imagem {
+    height: 230px;
+    background: #eef4ff;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 80px;
+    margin-bottom: 20px;
+}
+
+.selo {
+    display: inline-block;
+    background: #0757d9;
+    color: white;
+    font-size: 11px;
+    font-weight: 800;
+    padding: 5px 9px;
+    border-radius: 20px;
+    margin-bottom: 10px;
+}
+
+.produto h3 {
+    font-size: 21px;
+    margin-bottom: 8px;
+}
+
+.produto p {
+    color: #6b7280;
+    margin-bottom: 20px;
+}
+
+.produto button {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #d1d5db;
+    background: white;
+    color: #0757d9;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 15px;
+}
+
+.produto button:hover {
+    background: #0757d9;
+    color: white;
+}
+
+/* CHAMADAS */
+
+.chamadas {
+    padding: 20px 7% 70px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.chamada {
+    background: #071b3d;
+    color: white;
+    padding: 30px;
+    border-radius: 16px;
+}
+
+.chamada:nth-child(2) {
+    background: #0757d9;
+}
+
+.chamada h3 {
+    font-size: 22px;
+    margin-bottom: 12px;
+}
+
+.chamada p {
+    color: #dbeafe;
+    margin-bottom: 20px;
+}
+
+.chamada a {
+    display: inline-block;
+    background: white;
+    color: #0757d9;
+    text-decoration: none;
+    padding: 10px 16px;
+    border-radius: 7px;
+    font-weight: 700;
+}
+
+/* SOBRE */
+
+.sobre {
+    background: white;
+    text-align: center;
+    padding: 80px 7%;
+    border-top: 1px solid #e5e7eb;
+}
+
+.sobre h2 {
+    font-size: 38px;
+    max-width: 700px;
+    margin: auto auto 20px;
+}
+
+.sobre > p:last-child {
+    max-width: 700px;
+    margin: auto;
+    color: #6b7280;
+}
+
+/* RODAPÉ */
+
+footer {
+    background: #071b3d;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+footer .logo {
+    margin-bottom: 10px;
+}
+
+footer .logo span {
+    color: white;
+}
+
+footer p {
+    color: #cbd5e1;
+    margin: 5px;
+}
+
+/* CELULAR */
+
+@media (max-width: 768px) {
+
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 18px 20px;
+    }
+
+    nav {
+        gap: 12px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    nav a {
+        font-size: 14px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 50px 20px;
+    }
+
+    .hero h1 {
+        font-size: 40px;
+    }
+
+    .hero-image {
+        width: 100%;
+        max-width: 400px;
+        height: 250px;
+    }
+
+    .beneficios {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 25px 20px;
+    }
+
+    .produtos-section {
+        padding: 50px 20px;
+    }
+
+    .titulo-section {
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 15px;
+    }
+
+    .titulo-section h2 {
+        font-size: 30px;
+    }
+
+    .produtos {
+        grid-template-columns: 1fr;
+    }
+
+    .chamadas {
+        grid-template-columns: 1fr;
+        padding: 10px 20px 50px;
+    }
+
+    .sobre {
+        padding: 60px 20px;
+    }
+
+    .sobre h2 {
+        font-size: 30px;
+    }
+}
+
+/* MELHORIAS VISUAIS - BC CONNECTION */
+
+.produto,
+.card,
+.chamada {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.produto:hover,
+.card:hover,
+.chamada:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+}
+
+button,
+.btn,
+.botao {
+    transition: transform 0.2s ease, opacity 0.2s ease;
+}
+
+button:hover,
+.btn:hover,
+.botao:hover {
+    transform: translateY(-2px);
+    opacity: 0.9;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    transition: color 0.2s ease;
+}
